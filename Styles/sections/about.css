@@ -1,0 +1,16 @@
+/* about + problem */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4rem)}
+@media (max-width:900px){.about-grid{grid-template-columns:1fr}}
+.lead{margin-top:1.1rem;color:var(--muted);max-width:56ch}
+.problem{border-left:4px solid var(--loss);padding-left:1.5rem}
+.problem h2{font-size:1.6rem;margin-bottom:.9rem}
+.problem p+p{margin-top:1rem}
+.chart h2{font-size:1.6rem;margin-bottom:1.25rem}
+.pie-wrap{display:flex;flex-wrap:wrap;align-items:center;gap:1.5rem}
+.pie-wrap svg{width:min(100%,14rem);flex:none}
+.legend{list-style:none;margin:0;padding:0;display:grid;gap:.9rem;flex:1;min-width:12rem}
+.legend li{display:flex;gap:.7rem;align-items:flex-start}
+.legend i{width:.9rem;height:.9rem;border-radius:3px;margin-top:.35rem;flex:none}
+.legend small{display:block;color:var(--muted);font-size:.85rem}
+.legend em{color:var(--muted);font-style:normal}
+.problem p{max-width:62ch}

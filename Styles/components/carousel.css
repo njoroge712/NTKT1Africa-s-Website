@@ -1,0 +1,8 @@
+.carousel{min-width:0;max-width:100%}
+.cview{display:flex;gap:1.25rem;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding-bottom:.75rem;scrollbar-width:none}
+.cview::-webkit-scrollbar{display:none}
+.cview>*{flex:none;scroll-snap-align:start}
+.cctrl{display:flex;gap:.6rem;justify-content:flex-end;margin-top:.5rem}
+.cbtn{width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:700 1.2rem var(--font);cursor:pointer;transition:background .2s,color .2s}
+.cbtn:hover:not(:disabled){background:var(--green);color:#fff;border-color:var(--green)}
+.cbtn:disabled{opacity:.35;cursor:default}

@@ -1,0 +1,7 @@
+/* one orchestrated load moment */
+@media (prefers-reduced-motion:no-preference){
+  .hero h1,.hero .mission,.hero .btn,.calc{animation:rise .8s cubic-bezier(.2,.8,.2,1) both}
+  .hero .mission{animation-delay:.1s}.hero .btn{animation-delay:.2s}.calc{animation-delay:.25s}
+  @keyframes rise{from{opacity:0;transform:translateY(16px)}}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fill{transition:none}}

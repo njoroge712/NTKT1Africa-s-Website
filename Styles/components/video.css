@@ -1,0 +1,10 @@
+/* video */
+.video{position:relative;margin-top:1rem;max-width:36rem;aspect-ratio:16/9;border-radius:1rem;overflow:hidden;background:linear-gradient(135deg,var(--green-ink),var(--ink));background-size:cover;background-position:center}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.play{position:absolute;inset:0;width:100%;display:flex;align-items:center;justify-content:center;gap:.75rem;background:none;border:0;color:#fff;font:700 1rem var(--font);cursor:pointer}
+.play:hover .tri{transform:scale(1.08)}
+.tri{width:3.4rem;height:3.4rem;border-radius:50%;background:var(--gold);position:relative;transition:transform .2s}
+.tri::after{content:"";position:absolute;left:1.4rem;top:1.05rem;border-left:1.05rem solid #0f2419;border-top:.65rem solid transparent;border-bottom:.65rem solid transparent}
+.yt{display:inline-block;margin-top:.5rem;font-size:.9rem;color:var(--green-ink);font-weight:600}
+.video[data-poster]{background-position:center 40%}
+.video[data-poster] .play{background:rgba(0,0,0,.28);text-shadow:0 1px 4px rgba(0,0,0,.6)}

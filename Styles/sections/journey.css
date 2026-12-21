@@ -1,0 +1,16 @@
+/* journey */
+.journey-car{margin-top:2.5rem}
+.slide{width:min(34rem,88vw);background:transparent;border:0;padding:0}
+.slide .tag{color:var(--green-ink);font-weight:600;font-size:.9rem}
+.slide h3{font-size:1.3rem;margin-top:.15rem}
+.slide p{color:var(--muted);margin-top:.4rem;min-height:5.2em}
+.slide .video{max-width:none}
+ol.steps{list-style:none;margin:2.5rem 0 0;padding:0;position:relative}
+ol.steps::before{content:"";position:absolute;left:1.15rem;top:.5rem;bottom:.5rem;width:2px;background:var(--line)}
+.step{position:relative;padding:0 0 2rem 3.5rem}
+.step:last-child{padding-bottom:0}
+.dot{position:absolute;left:0;top:0;width:2.35rem;height:2.35rem;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.95rem}
+.step h3{font-size:1.25rem}
+.step .tag{color:var(--green-ink);font-weight:600;font-size:.9rem}
+.step p{color:var(--muted);margin-top:.35rem;max-width:58ch}
+.slot{margin-top:.9rem;max-width:30rem;aspect-ratio:16/9;border:2px dashed var(--line);border-radius:1rem;display:grid;place-items:center;color:var(--muted);font-size:.9rem}
