@@ -14,3 +14,12 @@
 .sol-grid{--sol-img:clamp(16rem,40vw,34.4rem);display:grid;grid-template-columns:1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;margin-top:1.25rem}
 @media (max-width:900px){.sol-grid{grid-template-columns:1fr}}
 .sol-copy .solution-text{margin-top:0}
+.disclaim{margin-top:1rem;padding:.75rem 1rem;border-left:3px solid var(--gold);background:color-mix(in srgb,var(--gold) 10%,transparent);border-radius:0 8px 8px 0;font-size:.95rem}
+/* wide screens: story on the left, the two roles stacked on the right */
+@media (min-width:1000px){
+  .sol-copy{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(2rem,4vw,4rem);align-items:start}
+  .sol-copy .split{grid-template-columns:1fr;margin-top:0}
+  .solution-text{max-width:none}
+}
+.feats{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+@media (min-width:1000px){.feats{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:2.5rem}}

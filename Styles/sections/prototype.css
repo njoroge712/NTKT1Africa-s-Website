@@ -8,7 +8,7 @@
 .note{margin-top:1.5rem;color:var(--muted);font-size:.85rem;max-width:56ch}
 .logo-ntkt .afr{width:1.3rem;height:1.4rem}
 .opay-img{display:block;height:1.45rem;width:auto;background:#fff;padding:.2rem .5rem;border-radius:.45rem}
-.phone{justify-self:center;width:min(19.5rem,100%);height:41rem;padding:.7rem;border-radius:2.6rem;background:#0f2419;box-shadow:0 30px 60px -25px rgba(0,0,0,.45),inset 0 0 0 2px #2a4a38;position:relative}
+.phone{justify-self:center;width:min(19.5rem,100%);height:min(41rem,calc(100svh - 6rem));min-height:33rem;padding:.7rem;border-radius:2.6rem;background:#0f2419;box-shadow:0 30px 60px -25px rgba(0,0,0,.45),inset 0 0 0 2px #2a4a38;position:relative}
 .phone::before{content:"";position:absolute;top:1.15rem;left:50%;transform:translateX(-50%);width:5.5rem;height:1.2rem;border-radius:999px;background:#0f2419;z-index:3}
 .screen{background:var(--paper);color:var(--ink);border-radius:2rem;height:100%;display:flex;flex-direction:column;overflow:hidden;position:relative}
 .screen [hidden]{display:none!important}
@@ -81,3 +81,10 @@
 .ref{color:var(--muted);font-size:.8rem;margin-top:.5rem}
 .toast{position:absolute;left:1rem;right:1rem;bottom:4.6rem;margin:0;padding:.55rem .8rem;border-radius:.8rem;background:var(--ink);color:var(--paper);font-size:.75rem;text-align:center;opacity:0;pointer-events:none;transition:opacity .25s}
 .toast.on{opacity:1}
+.recv .fee{margin-top:.35rem;padding-top:.35rem;border-top:1px dashed color-mix(in srgb,var(--green) 40%,transparent);color:var(--ink)}
+/* first-visit prompt on Log in, and the restart control */
+@media (prefers-reduced-motion:no-preference){.pbtn.pulse{animation:pulse 2s ease-out infinite}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--green) 55%,transparent)}80%,100%{box-shadow:0 0 0 14px transparent}}
+.proto-actions{margin-top:1rem}
+.restart{background:none;border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:.45rem 1rem;font:600 .9rem var(--font);cursor:pointer;transition:background .2s,border-color .2s}
+.restart:hover{border-color:var(--green);background:color-mix(in srgb,var(--green) 10%,transparent)}

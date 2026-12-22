@@ -1,8 +1,44 @@
+/* carousel */
+@property --fl{syntax:"<length>";inherits:false;initial-value:0px}
+@property --fr{syntax:"<length>";inherits:false;initial-value:0px}
 .carousel{min-width:0;max-width:100%}
-.cview{display:flex;gap:1.25rem;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding-bottom:.75rem;scrollbar-width:none}
+.cview{
+  --fl:3.5rem;--fr:3.5rem;
+  display:flex;gap:1.5rem;overflow-x:auto;overscroll-behavior-x:contain;
+  scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:.5rem 0 2rem;margin-bottom:-1rem;scrollbar-width:none;
+  cursor:grab;
+  /* soft fade at an edge only while there is more to see that way */
+  -webkit-mask-image:linear-gradient(to right,transparent 0,#000 var(--fl),#000 calc(100% - var(--fr)),transparent 100%);
+          mask-image:linear-gradient(to right,transparent 0,#000 var(--fl),#000 calc(100% - var(--fr)),transparent 100%);
+  transition:--fl .3s,--fr .3s;
+}
+.at-start .cview{--fl:0px}
+.at-end .cview{--fr:0px}
 .cview::-webkit-scrollbar{display:none}
-.cview>*{flex:none;scroll-snap-align:start}
-.cctrl{display:flex;gap:.6rem;justify-content:flex-end;margin-top:.5rem}
-.cbtn{width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:700 1.2rem var(--font);cursor:pointer;transition:background .2s,color .2s}
-.cbtn:hover:not(:disabled){background:var(--green);color:#fff;border-color:var(--green)}
-.cbtn:disabled{opacity:.35;cursor:default}
+.cview:focus-visible{outline-offset:-3px}
+.cview>*{flex:none;scroll-snap-align:start;transform:translateX(var(--pull,0px));will-change:transform}
+.cview.dragging{cursor:grabbing;scroll-snap-type:none;scroll-behavior:auto;user-select:none;-webkit-user-select:none}
+/* spring back after a stretch: the overshooting curve gives the elastic feel */
+.cview.springing>*{transition:transform .6s cubic-bezier(.34,1.56,.64,1)}
+.cview.bump-end>*{animation:bump-end .55s cubic-bezier(.3,.7,.4,1)}
+.cview.bump-start>*{animation:bump-start .55s cubic-bezier(.3,.7,.4,1)}
+@keyframes bump-end{30%{transform:translateX(-26px)}65%{transform:translateX(7px)}100%{transform:none}}
+@keyframes bump-start{30%{transform:translateX(26px)}65%{transform:translateX(-7px)}100%{transform:none}}
+
+/* controls: dots + counter on the left, arrows on the right */
+.cctrl{display:flex;align-items:center;gap:.6rem;margin-top:.75rem}
+.cnav{display:flex;align-items:center;gap:1rem;margin-right:auto}
+.cdots{display:flex;gap:.4rem}
+.cdot{width:.6rem;height:.6rem;padding:0;border:0;border-radius:999px;background:var(--line);cursor:pointer;transition:width .3s cubic-bezier(.2,.8,.2,1),background .3s}
+.cdot.on{width:1.6rem;background:var(--accent-line)}
+.cdot:hover{background:color-mix(in srgb,var(--accent-line) 60%,var(--line))}
+.ccount{color:var(--muted);font-size:.9rem;font-weight:600;font-variant-numeric:tabular-nums}
+.cbtn{width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:700 1.2rem var(--font);cursor:pointer;transition:background .2s,color .2s,opacity .2s,transform .15s}
+.cbtn:hover:not([aria-disabled="true"]){background:var(--green);color:#fff;border-color:var(--green)}
+.cbtn:active{transform:scale(.94)}
+.cbtn[aria-disabled="true"]{opacity:.4;cursor:default}
+
+/* slides lift slightly on hover */
+.slide .video{transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s}
+@media (hover:hover){.slide:hover .video{transform:translateY(-4px);box-shadow:0 18px 36px -20px rgba(15,36,25,.55)}}
+@media (prefers-reduced-motion:reduce){.cview{scroll-behavior:auto}.cview>*,.cdot,.slide .video{transition:none!important;animation:none!important}}

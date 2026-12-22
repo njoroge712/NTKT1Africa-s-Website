@@ -2,13 +2,16 @@
 html{scroll-behavior:smooth;scroll-padding-top:calc(5rem + env(safe-area-inset-top,0px))}
 body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.65 var(--font);-webkit-font-smoothing:antialiased}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--paper);z-index:20}
-h1,h2,h3{line-height:1.08;margin:0;letter-spacing:-.02em}
+h1,h2,h3{line-height:1.08;margin:0;letter-spacing:-.02em;text-wrap:balance}
 p{margin:0}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
 .skip{position:absolute;left:-999px;top:0;background:var(--ink);color:var(--paper);padding:.6rem 1rem;z-index:50}
 .skip:focus{left:1rem;top:1rem}
-.wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}
+.wrap{width:min(1440px,100% - clamp(2.5rem,6vw,6rem));margin-inline:auto}
 section{padding:clamp(3.5rem,9vw,7rem) 0}
 h2{font-size:clamp(1.9rem,4.2vw,3rem);font-weight:800}
 .sub{margin-top:1.25rem;font-weight:600;color:var(--ink)}
+sup{line-height:0;font-size:.7em}
+sup a{color:var(--green-ink);text-decoration:none;font-weight:600;padding:0 .1em}
+sup a:hover{text-decoration:underline}
