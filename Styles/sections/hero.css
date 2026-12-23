@@ -6,7 +6,17 @@ h1{font-family:"Spectral",Georgia,"Times New Roman",serif;font-size:clamp(2.4rem
 h1 span{color:var(--accent)}
 .mission{margin-top:1.5rem;max-width:52ch;font-size:1.2rem;color:var(--muted)}
 .mission strong{display:block;color:var(--ink);font-size:1rem;margin-bottom:.35rem}
-.btn{display:inline-block;margin-top:1.75rem;padding:.9rem 1.5rem;border-radius:999px;background:var(--green);color:#fff;font-weight:700;text-decoration:none;transition:transform .2s,background .2s}
+.btn{
+    display:inline-block;
+    margin-top:1.75rem;
+    padding:.9rem 1.5rem;
+    border-radius:999px;
+    background:none;
+    color:#fff;
+    font-weight:700;
+    text-decoration:none;
+    transition:transform .2s,background .2s
+}
 .btn:hover{background:var(--green-ink);transform:translateY(-2px)}
 .hero{position:relative;overflow:hidden}
 .hero::before{content:"";position:absolute;right:-3%;top:50%;transform:translateY(-50%);width:min(44rem,75%);aspect-ratio:404/446;background:url("../../images/hero.jpg") center/contain no-repeat;opacity:.2;mix-blend-mode:multiply;pointer-events:none}
