@@ -213,14 +213,85 @@
 
   <section id="team" aria-labelledby="team-t">
     <div class="wrap">
-      <h2 id="team-t">Meet the team</h2>
-      <p class="lead">Five people, different perspectives, one shared space to learn and build together. Led by our team leader. Our home countries, <strong>N</strong>igeria, <strong>T</strong>ogo, <strong>K</strong>enya and <strong>T</strong>anzania, give us our name: NTKT.</p>
-      <div class="team-list">
-        <article class="member-row"><div class="member"><div class="headshot"><img src="images/team/john-m-njoroge-360.jpg" srcset="images/team/john-m-njoroge-360.jpg 360w, images/team/john-m-njoroge.jpg 560w" sizes="(max-width:760px) min(calc(100vw - 2.5rem), 22rem), 22rem" decoding="async" alt="Portrait of John M. Njoroge" loading="lazy" width="560" height="747"></div><div class="info"><h3>John M. Njoroge</h3></div></div><div class="story"><p>My name is John Muroki Njoroge and I’m from <strong>K</strong>enya (+254). I am the team leader and heart of NTKT.</p><p><strong>Fun fact:</strong> I love playing Call of Duty Mobile, and I’m much less serious than I look.</p><p><strong>Contribution to the team:</strong> Leadership and innovation.</p></div></article>
-        <article class="member-row flip"><div class="member"><div class="headshot"><img src="images/team/olusomo-orebiyii-360.jpg" srcset="images/team/olusomo-orebiyii-360.jpg 360w, images/team/olusomo-orebiyii.jpg 560w" sizes="(max-width:760px) min(calc(100vw - 2.5rem), 22rem), 22rem" decoding="async" alt="Portrait of Olusomo Orebiyii" loading="lazy" width="560" height="747"></div><div class="info"><h3>Olusomo Orebiyii</h3></div></div><div class="story"><p>My name is Olusomo Orebiyii. I am from <strong>N</strong>igeria. I am passionate about politics, art and football.</p><p><strong>Fun fact:</strong> I am very friendly despite my serious demeanor and I speak five languages.</p><p><strong>Contribution to the team:</strong> Cooperation and support to team objectives.</p></div></article>
-        <article class="member-row"><div class="member"><div class="headshot"><img src="images/team/oluwalonimi-orebiyii-360.jpg" srcset="images/team/oluwalonimi-orebiyii-360.jpg 360w, images/team/oluwalonimi-orebiyii.jpg 560w" sizes="(max-width:760px) min(calc(100vw - 2.5rem), 22rem), 22rem" decoding="async" alt="Portrait of Oluwalonimi Orebiyii" loading="lazy" width="560" height="747"></div><div class="info"><h3>Oluwalonimi Orebiyii</h3></div></div><div class="story"><p>My name is Oluwalonimi Orebiyii. I’m from <strong>N</strong>igeria. I’m a big football fan and a lover of music.</p><p><strong>Fun fact:</strong> I listen to 6-8 hours of music a day.</p><p><strong>Contribution to the team:</strong> Energy and positivity.</p></div></article>
-        <article class="member-row flip"><div class="member"><div class="headshot"><img src="images/team/essi-benedicte-ahadji-360.jpg" srcset="images/team/essi-benedicte-ahadji-360.jpg 360w, images/team/essi-benedicte-ahadji.jpg 560w" sizes="(max-width:760px) min(calc(100vw - 2.5rem), 22rem), 22rem" decoding="async" alt="Portrait of Essi Bénédicte AHADJI" loading="lazy" width="560" height="747"></div><div class="info"><h3>Essi Bénédicte AHADJI</h3></div></div><div class="story"><p>My name is Essi Bénédicte AHADJI, and I am originally from <strong>T</strong>ogo. Outside of work, I have a strong passion for singing and dancing.</p><p><strong>Fun fact:</strong> I truly enjoy connecting with new people and continuously learning.</p><p><strong>Contribution to the team:</strong> Creativity.</p></div></article>
-        <article class="member-row"><div class="member"><div class="headshot"><img src="images/team/innocent-j-chuwa-360.jpg" srcset="images/team/innocent-j-chuwa-360.jpg 360w, images/team/innocent-j-chuwa.jpg 560w" sizes="(max-width:760px) min(calc(100vw - 2.5rem), 22rem), 22rem" decoding="async" alt="Portrait of Innocent J. Chuwa" loading="lazy" width="560" height="747"></div><div class="info"><h3>Innocent J. Chuwa</h3></div></div><div class="story"><p>My name is Innocent Joseph Chuwa and I am from <strong>T</strong>anzania. I am a professional graphite pencil artist and graphic designer. I enjoy drawing, watching animation and learning different languages.</p><p><strong>Fun fact:</strong> I love watching animations and anime but in every one I watch, I only remember the names of two characters.</p><p><strong>Contribution to the team:</strong> Graphic design, and marketing techniques.</p></div></article>
+      <div class="team-head">
+        <h2 id="team-t">Meet the team</h2>
+        <p class="lead">Five people from four countries, one shared mission. Our home countries give us our name: point at a letter to see who’s from where.</p>
+      </div>
+      <ul class="ntkt" aria-label="How our home countries spell NTKT"><li><button type="button" class="ltr" data-c="ng" aria-pressed="false"><b>N</b><span>Nigeria</span><small>Olusomo · Oluwalonimi</small></button></li><li><button type="button" class="ltr" data-c="tg" aria-pressed="false"><b>T</b><span>Togo</span><small>Essi Bénédicte</small></button></li><li><button type="button" class="ltr" data-c="ke" aria-pressed="false"><b>K</b><span>Kenya</span><small>John</small></button></li><li><button type="button" class="ltr" data-c="tz" aria-pressed="false"><b>T</b><span>Tanzania</span><small>Innocent</small></button></li></ul>
+      <article class="tlead" data-c="ke" data-l="K">
+        <div class="tphoto"><img src="images/team/john-m-njoroge-360.jpg" srcset="images/team/john-m-njoroge-360.jpg 360w, images/team/john-m-njoroge.jpg 560w" sizes="(max-width:760px) calc(100vw - 2.5rem), 22rem" alt="Portrait of John M. Njoroge" loading="lazy" decoding="async" width="560" height="747"></div>
+        <div class="tlead-body">
+          <div class="tags"><span class="t-role">Team Lead</span><span class="t-ctry"><b>K</b>Kenya</span></div>
+          <h3>John M. Njoroge</h3>
+          <p class="tbio">I keep NTKT moving: I set the direction, bring our ideas together and push us to innovate.</p>
+          <blockquote class="tfun"><span>Fun fact</span>I play Call of Duty Mobile, and I’m far less serious than I look.</blockquote>
+          <div class="tfoot"><ul class="brings" aria-label="Brings to the team"><li>Leadership</li><li>Innovation</li></ul><a class="ig" href="https://www.instagram.com/n.j.o.r.o.g._e?jplx=YWo1bHZrc3FjdGd4" target="_blank" rel="noopener" aria-label="John on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" class="dot"/></svg></a></div>
+        </div>
+      </article>
+      <div class="carousel team-car">
+        <div class="cview" tabindex="0" role="region" aria-label="Team members">
+          <article class="mcard" data-c="ng">
+            <div class="tphoto"><img src="images/team/olusomo-orebiyii-360.jpg" srcset="images/team/olusomo-orebiyii-360.jpg 360w, images/team/olusomo-orebiyii.jpg 560w" sizes="(max-width:760px) 78vw, (max-width:1100px) 45vw, 20rem" alt="Portrait of Olusomo Orebiyii" loading="lazy" decoding="async" width="560" height="747">
+              <div class="mmore" id="more-olusomo" aria-hidden="true">
+                <button type="button" class="mclose" aria-label="Close">×</button>
+                <p class="tbio">I tell NTKT’s story and rally people behind our goals. Passionate about politics, art and football.</p>
+                <blockquote class="tfun"><span>Fun fact</span>I speak five languages, and I’m friendlier than my serious face suggests.</blockquote>
+                <ul class="brings" aria-label="Brings to the team"><li>Cooperation</li><li>Support</li></ul>
+              </div>
+            </div>
+            <div class="mbody">
+              <div class="tags"><span class="t-role">Marketing Lead</span><span class="t-ctry"><b>N</b>Nigeria</span></div>
+              <h3>Olusomo Orebiyii</h3>
+              <div class="mact"><button type="button" class="more" aria-expanded="false" aria-controls="more-olusomo">About Olusomo</button><a class="ig" href="https://www.instagram.com/somoceo?evlk=Mm51em1icGFsMjl1" target="_blank" rel="noopener" aria-label="Olusomo on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" class="dot"/></svg></a></div>
+            </div>
+          </article>
+          <article class="mcard" data-c="ng">
+            <div class="tphoto"><img src="images/team/oluwalonimi-orebiyii-360.jpg" srcset="images/team/oluwalonimi-orebiyii-360.jpg 360w, images/team/oluwalonimi-orebiyii.jpg 560w" sizes="(max-width:760px) 78vw, (max-width:1100px) 45vw, 20rem" alt="Portrait of Oluwalonimi Orebiyii" loading="lazy" decoding="async" width="560" height="747">
+              <div class="mmore" id="more-oluwalonimi" aria-hidden="true">
+                <button type="button" class="mclose" aria-label="Close">×</button>
+                <p class="tbio">I build the relationships NTKT needs to grow, and bring energy to every room. Big football and music fan.</p>
+                <blockquote class="tfun"><span>Fun fact</span>I listen to 6–8 hours of music a day.</blockquote>
+                <ul class="brings" aria-label="Brings to the team"><li>Energy</li><li>Positivity</li></ul>
+              </div>
+            </div>
+            <div class="mbody">
+              <div class="tags"><span class="t-role">Partnerships</span><span class="t-ctry"><b>N</b>Nigeria</span></div>
+              <h3>Oluwalonimi Orebiyii</h3>
+              <div class="mact"><button type="button" class="more" aria-expanded="false" aria-controls="more-oluwalonimi">About Oluwalonimi</button><a class="ig" href="https://www.instagram.com/orebiyii__?avpt=MWVhYWZxcTlod20wZA==" target="_blank" rel="noopener" aria-label="Oluwalonimi on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" class="dot"/></svg></a></div>
+            </div>
+          </article>
+          <article class="mcard" data-c="tg">
+            <div class="tphoto"><img src="images/team/essi-benedicte-ahadji-360.jpg" srcset="images/team/essi-benedicte-ahadji-360.jpg 360w, images/team/essi-benedicte-ahadji.jpg 560w" sizes="(max-width:760px) 78vw, (max-width:1100px) 45vw, 20rem" alt="Portrait of Essi Bénédicte AHADJI" loading="lazy" decoding="async" width="560" height="747">
+              <div class="mmore" id="more-essi" aria-hidden="true">
+                <button type="button" class="mclose" aria-label="Close">×</button>
+                <p class="tbio">I shape how NTKT speaks to the world, with creativity at the heart of it. I love singing and dancing.</p>
+                <blockquote class="tfun"><span>Fun fact</span>I love meeting new people and never stop learning.</blockquote>
+                <ul class="brings" aria-label="Brings to the team"><li>Creativity</li></ul>
+              </div>
+            </div>
+            <div class="mbody">
+              <div class="tags"><span class="t-role">Communications Manager</span><span class="t-ctry"><b>T</b>Togo</span></div>
+              <h3>Essi Bénédicte AHADJI</h3>
+              <div class="mact"><button type="button" class="more" aria-expanded="false" aria-controls="more-essi">About Essi Bénédicte</button><a class="ig" href="https://www.instagram.com/essibenedicteahadji?evlk=MWw4bWszeTRtaHJpbA==" target="_blank" rel="noopener" aria-label="Essi Bénédicte on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" class="dot"/></svg></a></div>
+            </div>
+          </article>
+          <article class="mcard" data-c="tz">
+            <div class="tphoto"><img src="images/team/innocent-j-chuwa-360.jpg" srcset="images/team/innocent-j-chuwa-360.jpg 360w, images/team/innocent-j-chuwa.jpg 560w" sizes="(max-width:760px) 78vw, (max-width:1100px) 45vw, 20rem" alt="Portrait of Innocent J. Chuwa" loading="lazy" decoding="async" width="560" height="747">
+              <div class="mmore" id="more-innocent" aria-hidden="true">
+                <button type="button" class="mclose" aria-label="Close">×</button>
+                <p class="tbio">I design how NTKT looks, from graphics to marketing. A professional graphite pencil artist who loves animation and languages.</p>
+                <blockquote class="tfun"><span>Fun fact</span>I watch a lot of anime, but only ever remember two character names.</blockquote>
+                <ul class="brings" aria-label="Brings to the team"><li>Graphic design</li><li>Marketing</li></ul>
+              </div>
+            </div>
+            <div class="mbody">
+              <div class="tags"><span class="t-role">Designer</span><span class="t-ctry"><b>T</b>Tanzania</span></div>
+              <h3>Innocent J. Chuwa</h3>
+              <div class="mact"><button type="button" class="more" aria-expanded="false" aria-controls="more-innocent">About Innocent</button><a class="ig" href="https://www.instagram.com/inooschuwa?evlk=d2ZkNXk0MnNqOTRw" target="_blank" rel="noopener" aria-label="Innocent on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" class="dot"/></svg></a></div>
+            </div>
+          </article>
+        </div>
+        <div class="cctrl"><button type="button" class="cbtn" data-dir="-1" aria-label="Previous team member">←</button><button type="button" class="cbtn" data-dir="1" aria-label="Next team member">→</button></div>
       </div>
     </div>
   </section>
@@ -290,6 +361,7 @@
 <script src="Scripts/mobile-menu.js"></script>
 <script src="Scripts/scroll-spy.js"></script>
 <script src="Scripts/cost-calculator.js"></script>
+<script src="Scripts/team.js"></script>
 <script src="Scripts/carousel.js"></script>
 <script src="Scripts/prototype-app.js"></script>
 <script src="Scripts/video-embed.js"></script>

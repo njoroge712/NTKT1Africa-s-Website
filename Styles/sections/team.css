@@ -1,26 +1,82 @@
 /* team */
-.team-cards{margin-top:2.5rem;display:grid;grid-template-columns:minmax(0,1fr);gap:1.5rem}
-.sub-title{font-size:1.35rem;margin-top:.5rem}
-.leader-row{display:flex;justify-content:flex-start}
-.member{background:var(--surface);border:1px solid var(--line);border-radius:1.25rem;overflow:hidden;display:flex;flex-direction:column}
-.member.leader{width:min(100%,23rem);border:2px solid var(--green)}
-.members .member{width:min(22.54rem,86vw)}
-.headshot{aspect-ratio:3/4;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.6rem;background:color-mix(in srgb,var(--green) 10%,var(--paper));color:var(--muted);font-size:.9rem;font-weight:600}
-.headshot img{width:100%;height:100%;object-fit:cover}
-.info{padding:1rem 1.15rem 1.25rem}
-.info h3{font-size:1.1rem;margin:0;line-height:1.2}
-.role{color:var(--green-ink);font-weight:700;font-size:.9rem;margin-top:.25rem}
-.bio{color:var(--muted);font-size:.93rem;line-height:1.5;margin-top:.5rem}
-.bio strong{color:var(--ink)}
-.team-list{margin-top:2.5rem;display:grid;gap:clamp(2.5rem,6vw,4.5rem)}
-.member-row{display:flex;align-items:center;gap:clamp(1.5rem,4vw,3.5rem)}
-.member-row.flip{flex-direction:row-reverse}
-.team-list .member{flex:none;width:min(100%,20rem)}
-.story{flex:1;font-family:"Spectral",Georgia,"Times New Roman",serif;font-weight:200;font-size:clamp(1.2rem,2.3vw,1.5rem);line-height:1.6;color:var(--ink)}
-.story p+p{margin-top:1rem}
-.story strong{font-weight:600}
-@media (max-width:760px){.member-row,.member-row.flip{flex-direction:column;align-items:stretch}.team-list .member{align-self:center}}
-.headshot img{object-position:center 22%}
-.story{max-width:62ch}
-.member-row{justify-content:center}
-.team-list .member{width:min(100%,22rem)}
+.team-head .lead{max-width:60ch}
+
+/* N T K T letter tiles */
+.ntkt{list-style:none;margin:2rem 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(.5rem,1.5vw,1rem)}
+.ltr{position:relative;width:100%;height:100%;display:grid;gap:.15rem;justify-items:start;text-align:left;padding:1rem 1.25rem 1.15rem;border:1px solid var(--line);border-radius:1.25rem;background:var(--surface);color:var(--ink);font-family:var(--font);cursor:pointer;overflow:hidden;transition:border-color .25s,transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s}
+.ltr b{font-size:clamp(2.4rem,5vw,3.6rem);font-weight:800;line-height:1;letter-spacing:-.04em;color:var(--green-ink);transition:color .25s}
+.ltr span{font-weight:700;font-size:1rem}
+.ltr small{color:var(--muted);font-size:.85rem}
+.ltr::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:var(--accent-line);transform:scaleX(0);transform-origin:left;transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+.ltr:hover,.ltr.on{border-color:var(--accent-line);transform:translateY(-2px);box-shadow:0 14px 28px -20px rgba(15,36,25,.45)}
+.ltr:hover b,.ltr.on b{color:var(--accent-line)}
+.ltr:hover::after,.ltr.on::after{transform:scaleX(1)}
+.ltr[aria-pressed="true"]{background:color-mix(in srgb,var(--accent-line) 8%,var(--surface))}
+@media (max-width:560px){.ltr{padding:.8rem .75rem;justify-items:center;text-align:center}.ltr small{display:none}.ltr span{font-size:.82rem}}
+
+/* shared: photo, tags, fun fact, chips, Instagram */
+.tphoto{position:relative;overflow:hidden;aspect-ratio:3/4;background:linear-gradient(160deg,color-mix(in srgb,var(--green) 14%,var(--paper)),color-mix(in srgb,var(--gold) 14%,var(--paper)))}
+.tphoto img{width:100%;height:100%;object-fit:cover;object-position:center top;filter:saturate(.94) contrast(1.03);transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+/* soft wash at the bottom of every photo ties the five together */
+.tphoto::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,color-mix(in srgb,var(--green-ink) 22%,transparent),transparent 38%);pointer-events:none}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem}
+.t-role,.t-ctry{display:inline-flex;align-items:center;gap:.4rem;border-radius:999px;padding:.22rem .7rem;font-size:.8rem;font-weight:700;line-height:1.4}
+.t-role{background:color-mix(in srgb,var(--green) 14%,transparent);color:var(--green-ink)}
+.t-ctry{border:1px solid var(--line);color:var(--muted)}
+.t-ctry b{display:grid;place-items:center;width:1.25rem;height:1.25rem;border-radius:50%;background:var(--accent-line);color:#fff;font-size:.7rem}
+.tbio{color:var(--ink)}
+.tfun{margin:1rem 0 0;padding:.75rem 1rem;border-left:3px solid var(--accent-line);border-radius:0 .75rem .75rem 0;background:color-mix(in srgb,var(--accent-line) 9%,transparent);font:italic 400 1.05rem/1.5 "Spectral",Georgia,serif;color:var(--ink)}
+.tfun span{display:block;font:700 .72rem var(--font);font-style:normal;letter-spacing:.07em;text-transform:uppercase;color:var(--accent);margin-bottom:.2rem}
+.brings{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.4rem}
+.brings li{border:1px solid var(--line);border-radius:999px;padding:.15rem .7rem;font-size:.82rem;color:var(--muted);font-weight:600}
+.ig{flex:none;display:grid;place-items:center;width:2.5rem;height:2.5rem;border-radius:50%;border:1px solid var(--line);color:var(--ink);transition:border-color .2s,color .2s,background .2s}
+.ig svg{width:1.2rem;height:1.2rem;fill:none;stroke:currentColor;stroke-width:2}
+.ig svg .dot{fill:currentColor;stroke:none}
+.ig:hover{border-color:var(--accent-line);color:var(--accent-line);background:color-mix(in srgb,var(--accent-line) 8%,transparent)}
+
+/* orange line along the top of a card on hover or when its letter is chosen */
+.tlead,.mcard{position:relative;background:var(--surface);border:1px solid var(--line);overflow:hidden;transition:opacity .3s,filter .3s,box-shadow .3s,border-color .3s}
+.tlead::before,.mcard::before{content:"";position:absolute;z-index:2;left:0;right:0;top:0;height:3px;background:var(--accent-line);transform:scaleX(0);transform-origin:left;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.tlead:hover::before,.mcard:hover::before,.match::before{transform:scaleX(1)}
+.tlead:hover,.mcard:hover,.match{box-shadow:0 22px 44px -30px rgba(15,36,25,.55)}
+@media (hover:hover){.tlead:hover .tphoto img,.mcard:hover .tphoto img{transform:scale(1.04)}}
+#team.hl .tlead:not(.match),#team.hl .mcard:not(.match){opacity:.4;filter:grayscale(.7)}
+
+/* team lead: featured card */
+.tlead{margin-top:2rem;border-radius:1.5rem;display:grid;grid-template-columns:minmax(0,22rem) minmax(0,1fr)}
+.tlead-body{padding:clamp(1.5rem,3.5vw,3rem);align-self:center}
+.tlead h3{font-size:clamp(1.8rem,3.2vw,2.5rem);margin:.85rem 0 .6rem}
+.tlead .tbio{font-size:clamp(1.05rem,1.6vw,1.25rem);max-width:48ch}
+.tlead .tfun{max-width:48ch}
+.tfoot{display:flex;align-items:center;gap:1rem;margin-top:1.5rem}
+.tlead-body{position:relative;z-index:1}
+/* large faint letter of the lead's country fills the open side of the card */
+.tlead::after{content:attr(data-l);position:absolute;right:clamp(1rem,4vw,4rem);bottom:-.18em;font:800 clamp(12rem,24vw,22rem)/1 var(--font);letter-spacing:-.05em;color:color-mix(in srgb,var(--accent-line) 10%,transparent);pointer-events:none}
+@media (max-width:1100px){.tlead::after{display:none}}
+@media (max-width:760px){.tlead{grid-template-columns:1fr}.tlead .tphoto{aspect-ratio:4/3}.tlead .tphoto img{object-position:center 18%}}
+
+/* member cards: grid on wide screens, swipeable row on phones */
+.team-car{margin-top:1.5rem}
+.mcard{border-radius:1.25rem;display:flex;flex-direction:column}
+.team-car .cview>.mcard{width:min(78vw,20rem)}
+.mbody{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.mbody h3{font-size:1.15rem;margin:.65rem 0 .9rem}
+.mact{display:flex;align-items:center;justify-content:space-between;gap:.75rem;margin-top:auto}
+.more{background:none;border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:.45rem .95rem;font:600 .88rem var(--font);cursor:pointer;transition:background .2s,border-color .2s}
+.more:hover,.more[aria-expanded="true"]{border-color:var(--green);background:color-mix(in srgb,var(--green) 10%,transparent)}
+/* bio panel that slides up over the photo */
+.mmore{position:absolute;inset:0;z-index:1;padding:1.25rem 1.15rem;display:flex;flex-direction:column;justify-content:flex-end;gap:.6rem;overflow:auto;
+  background:color-mix(in srgb,var(--surface) 93%,transparent);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+  opacity:0;visibility:hidden;transform:translateY(14px);transition:opacity .3s,transform .35s cubic-bezier(.2,.8,.2,1),visibility 0s .35s}
+.mcard.open .mmore{opacity:1;visibility:visible;transform:none;transition-delay:0s}
+.mmore .tbio{font-size:.98rem;line-height:1.55}
+.mmore .tfun{margin:0;font-size:.98rem}
+.mclose{position:absolute;top:.6rem;right:.6rem;width:2.2rem;height:2.2rem;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:400 1.3rem/1 var(--font);cursor:pointer}
+.mclose:hover{border-color:var(--accent-line)}
+@media (min-width:761px){
+  .team-car .cview{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.5rem;overflow:visible;padding:0;margin:0;cursor:auto;scroll-snap-type:none;-webkit-mask-image:none;mask-image:none}
+  .team-car .cview>.mcard{width:auto}
+  .team-car .cctrl{display:none}
+}
+@media (min-width:761px) and (max-width:1000px){.team-car .cview{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (prefers-reduced-motion:reduce){.ltr,.tphoto img,.mmore,.tlead::before,.mcard::before,.ltr::after{transition:none!important}}

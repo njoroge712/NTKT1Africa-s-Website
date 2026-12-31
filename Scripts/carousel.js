@@ -26,11 +26,12 @@
 
     // --- elastic edge -------------------------------------------------------
     var pull=0;
-    function rubber(d){if(reduce)return 0;var m=140;return (d<0?-1:1)*m*(1-1/(Math.abs(d)*.5/m+1))}
+    function rubber(d){if(reduce||maxScroll()<=1)return 0; // nothing to scroll: no stretch
+      var m=140;return (d<0?-1:1)*m*(1-1/(Math.abs(d)*.5/m+1))}
     function setPull(px,spring){pull=px;v.classList.toggle('springing',!!spring);v.style.setProperty('--pull',px.toFixed(1)+'px')}
     function release(){if(pull)setPull(0,true)}
     function bump(dir){ // short overshoot when you hit an end
-      if(reduce)return;v.classList.remove('bump-start','bump-end');void v.offsetWidth;v.classList.add(dir>0?'bump-end':'bump-start');
+      if(reduce||maxScroll()<=1)return;v.classList.remove('bump-start','bump-end');void v.offsetWidth;v.classList.add(dir>0?'bump-end':'bump-start');
     }
     v.addEventListener('animationend',function(){v.classList.remove('bump-start','bump-end')});
 

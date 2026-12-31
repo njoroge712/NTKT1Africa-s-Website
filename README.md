@@ -129,11 +129,11 @@ images/
 
 ## Team
 
-- **John M. Njoroge** (Kenya), team leader
-- **Olusomo Orebiyii** (Nigeria)
-- **Oluwalonimi Orebiyii** (Nigeria)
-- **Essi Bénédicte AHADJI** (Togo)
-- **Innocent J. Chuwa** (Tanzania)
+- **John M. Njoroge** (Kenya), Team Lead
+- **Olusomo Orebiyii** (Nigeria), Marketing Lead
+- **Oluwalonimi Orebiyii** (Nigeria), Partnerships
+- **Essi Bénédicte AHADJI** (Togo), Communications Manager
+- **Innocent J. Chuwa** (Tanzania), Designer
 
 Follow us on [YouTube](https://youtube.com/@ntkt1africa) and [Instagram](https://www.instagram.com/ntkt_africa).
 
