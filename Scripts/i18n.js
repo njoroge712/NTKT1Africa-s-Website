@@ -63,7 +63,7 @@
     ['#team .lead','Cinq personnes, quatre pays, une même mission. Nos pays d’origine nous donnent notre nom : choisissez une lettre pour voir qui vient d’où.'],
     ['.ltr-c',['Nigeria','Tanzanie','Kenya','Togo']],
     ['.t-role',['Chef d’équipe','Responsable marketing','Partenariats','Responsable communication','Designer']],
-    ['.t-ctry',['<b>K</b>Kenya','<b>N</b>Nigeria','<b>N</b>Nigeria','<b>T</b>Togo','<b>T</b>Tanzanie']],
+    ['.t-ctry > span',['Kenya','Nigeria','Nigeria','Togo','Tanzanie']],
     ['#team .tbio',[
       'Je fais avancer NTKT : je fixe le cap, je rassemble nos idées et je pousse l’équipe à innover.',
       'Je raconte l’histoire de NTKT et je rallie les gens à nos objectifs. La politique, l’art et le football me passionnent.',

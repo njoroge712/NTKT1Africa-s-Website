@@ -1,13 +1,15 @@
 /* solution */
-.solution-text{margin-top:1.25rem;border-left:4px solid var(--green);padding-left:1.5rem;max-width:68ch}
+.solution-text{margin-top:1.25rem;max-width:68ch}
 .solution-text p+p{margin-top:1rem}
 .split{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;margin-top:2rem}
 @media (max-width:640px){.split{grid-template-columns:1fr}}
-.split>div{background:var(--glass-bg);-webkit-backdrop-filter:var(--glass-filter);backdrop-filter:var(--glass-filter);border:1px solid var(--glass-line);border-radius:1.25rem;padding:1.25rem 1.5rem}
+.split>div{background:var(--tile-bg);border:1px solid var(--tile-line);border-radius:1.25rem;padding:1.25rem 1.5rem}
 .split h3{font-size:1.2rem;margin-bottom:.35rem;color:var(--green-ink)}
 .split p{color:var(--muted)}
-.feats{list-style:none;margin:2rem 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.5rem}
-.feats li{border-top:2px solid var(--green);padding-top:.9rem}
+/* hairline divisions, matching the numbers strip under the hero.
+   Each item draws a line on its left and top; the list clips the outer ones. */
+.feats{list-style:none;margin:2.5rem 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0;overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.feats li{padding:1.4rem clamp(.75rem,2vw,1.5rem);box-shadow:-1px 0 0 var(--line),0 -1px 0 var(--line)}
 .feats h3{font-size:1.1rem}
 .feats p{color:var(--muted);font-size:.95rem;margin-top:.35rem}
 /* solution photo */
@@ -22,4 +24,4 @@
   .solution-text{max-width:none}
 }
 .feats{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
-@media (min-width:1000px){.feats{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:2.5rem}}
+@media (min-width:1000px){.feats{grid-template-columns:repeat(3,minmax(0,1fr))}}
