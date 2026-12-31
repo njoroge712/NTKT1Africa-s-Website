@@ -1,14 +1,17 @@
 :root{
-  --paper:#f6f8f5; --surface:#ffffff; --ink:#0f2419; --muted:#4d6357; --line:#d5ded8;
+  /* neutral palette: black/white text, orange accents (green is kept only for the OPay mockup) */
+  --paper:#f7f7f5; --surface:#ffffff; --ink:#111111; --muted:#55595c; --line:#dcdddc;
   --green:#008751; --green-ink:#00663c; --loss:#b8400f; --gold:#e9b44c; --accent:#ae5a09; --accent-line:#d9700f;
   --font:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
   /* glass: the frosted look of the navbar (and labels that sit on photos) */
   --glass-bg:color-mix(in srgb,var(--paper) 55%,transparent); --glass-filter:blur(14px) saturate(1.5); --glass-line:color-mix(in srgb,var(--line) 75%,transparent);
+  /* buttons: orange outline, soft orange on hover */
+  --btn-line:var(--accent-line); --btn-hover:color-mix(in srgb,var(--accent-line) 12%,transparent);
   /* tiles and cards: fully transparent, with a soft border */
   --tile-bg:transparent; --tile-line:color-mix(in srgb,var(--line) 60%,transparent);
   box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --paper:#0c1812; --surface:#13241b; --ink:#eaf3ed; --muted:#a3b8ab; --line:#27402f;
+  --paper:#0e0f10; --surface:#17191b; --ink:#f5f5f4; --muted:#a9adb0; --line:#2d3033;
   --green:#2fbf7f; --green-ink:#5fd9a1; --loss:#ff9460; --gold:#e9b44c; --accent:#f5a85f; --accent-line:#f28c28;}}
-:root[data-theme="dark"]{--paper:#0c1812; --surface:#13241b; --ink:#eaf3ed; --muted:#a3b8ab; --line:#27402f; --green:#2fbf7f; --green-ink:#5fd9a1; --loss:#ff9460; --accent:#f5a85f; --accent-line:#f28c28;}
+:root[data-theme="dark"]{--paper:#0e0f10; --surface:#17191b; --ink:#f5f5f4; --muted:#a9adb0; --line:#2d3033; --green:#2fbf7f; --green-ink:#5fd9a1; --loss:#ff9460; --accent:#f5a85f; --accent-line:#f28c28;}

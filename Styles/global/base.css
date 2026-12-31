@@ -13,5 +13,5 @@ section{padding:clamp(3.5rem,9vw,7rem) 0}
 h2{font-size:clamp(1.9rem,4.2vw,3rem);font-weight:800}
 .sub{margin-top:1.25rem;font-weight:600;color:var(--ink)}
 sup{line-height:0;font-size:.7em}
-sup a{color:var(--green-ink);text-decoration:none;font-weight:600;padding:0 .1em}
+sup a{color:var(--ink);text-decoration:none;font-weight:800;padding:0 .1em}
 sup a:hover{text-decoration:underline}

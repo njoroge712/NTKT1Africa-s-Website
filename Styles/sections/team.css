@@ -5,7 +5,7 @@
 .ntkt{list-style:none;margin:2rem 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(.5rem,1.5vw,1rem)}
 .ltr{position:relative;width:100%;height:100%;display:grid;gap:.15rem;justify-items:start;text-align:left;padding:1rem 1.25rem 1.15rem;border:1px solid var(--tile-line);border-radius:1.25rem;background:var(--tile-bg);color:var(--ink);font-family:var(--font);cursor:pointer;overflow:hidden;transition:border-color .25s,transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s}
 .ltr-top{display:flex;align-items:center;justify-content:space-between;width:100%;gap:.75rem}
-.ltr b{font-size:clamp(2.4rem,5vw,3.6rem);font-weight:800;line-height:1;letter-spacing:-.04em;color:var(--green-ink);transition:color .25s}
+.ltr b{font-size:clamp(2.4rem,5vw,3.6rem);font-weight:800;line-height:1;letter-spacing:-.04em;color:var(--ink);transition:color .25s}
 .flag{flex:none;width:clamp(2rem,3.4vw,2.8rem);aspect-ratio:3/2;height:auto;border-radius:.3rem;box-shadow:0 0 0 1px var(--tile-line),0 4px 10px -6px rgba(15,36,25,.5);transition:transform .3s cubic-bezier(.2,.8,.2,1)}
 .ltr-c{font-weight:700;font-size:1rem}
 .ltr small{color:var(--muted);font-size:.85rem}
@@ -45,15 +45,15 @@
 
 .tags{display:flex;flex-wrap:wrap;gap:.35rem}
 .t-role,.t-ctry{display:inline-flex;align-items:center;gap:.35rem;border-radius:999px;padding:.2rem .65rem;font-size:.78rem;font-weight:700;line-height:1.4}
-.t-role{border:1px solid color-mix(in srgb,var(--green) 45%,transparent);color:var(--green-ink)}
+.t-role{border:1px solid var(--tile-line);color:var(--ink)}
 .t-ctry{border:1px solid var(--tile-line);color:var(--muted)}
 .flag-sm{flex:none;width:1.35rem;height:.9rem;border-radius:.18rem;box-shadow:0 0 0 1px rgba(0,0,0,.12)}
-.more{background:none;border:1px solid var(--tile-line);color:var(--ink);border-radius:999px;padding:.45rem .9rem;font:600 .86rem var(--font);cursor:pointer;transition:background .2s,border-color .2s;white-space:nowrap}
-.more:hover,.more[aria-expanded="true"]{border-color:var(--accent-line);background:color-mix(in srgb,var(--accent-line) 8%,transparent)}
-.ig{flex:none;display:grid;place-items:center;width:2.4rem;height:2.4rem;border-radius:50%;border:1px solid var(--tile-line);color:var(--ink);transition:border-color .2s,color .2s,background .2s}
+.more{background:none;border:2px solid var(--btn-line);color:var(--ink);border-radius:999px;padding:.45rem .9rem;font:600 .86rem var(--font);cursor:pointer;transition:background .2s,border-color .2s;white-space:nowrap}
+.more:hover,.more[aria-expanded="true"]{border-color:var(--btn-line);background:var(--btn-hover)}
+.ig{flex:none;display:grid;place-items:center;width:2.4rem;height:2.4rem;border-radius:50%;border:2px solid var(--btn-line);color:var(--ink);transition:border-color .2s,color .2s,background .2s}
 .ig svg{width:1.15rem;height:1.15rem;fill:none;stroke:currentColor;stroke-width:2}
 .ig svg .dot{fill:currentColor;stroke:none}
-.ig:hover{border-color:var(--accent-line);color:var(--accent-line);background:color-mix(in srgb,var(--accent-line) 8%,transparent)}
+.ig:hover{border-color:var(--btn-line);color:var(--ink);background:var(--btn-hover)}
 
 /* country label sits on the photo, so every card body lines up */
 .tphoto .t-ctry{position:absolute;left:.7rem;bottom:.7rem;background:var(--glass-bg);-webkit-backdrop-filter:var(--glass-filter);backdrop-filter:var(--glass-filter);color:var(--ink);border-color:var(--glass-line)}
@@ -63,10 +63,10 @@
   opacity:0;visibility:hidden;transform:translateY(14px);transition:opacity .3s,transform .35s cubic-bezier(.2,.8,.2,1),visibility 0s .35s}
 .mcard.open .mmore{opacity:1;visibility:visible;transform:none;transition-delay:0s}
 .tbio{color:var(--ink);font-size:.95rem;line-height:1.55}
-.tfun{margin:0;padding:.65rem .85rem;border-left:3px solid var(--accent-line);border-radius:0 .75rem .75rem 0;background:color-mix(in srgb,var(--accent-line) 10%,transparent);font:italic 400 .95rem/1.5 "Spectral",Georgia,serif;color:var(--ink)}
+.tfun{margin:0;padding:.65rem .85rem;border-radius:.75rem;background:color-mix(in srgb,var(--accent-line) 10%,transparent);font:italic 400 .95rem/1.5 "Spectral",Georgia,serif;color:var(--ink)}
 .tfun span{display:block;font:700 .7rem var(--font);font-style:normal;letter-spacing:.07em;text-transform:uppercase;color:var(--accent);margin-bottom:.15rem}
 .brings{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.35rem}
 .brings li{border:1px solid var(--tile-line);border-radius:999px;padding:.12rem .6rem;font-size:.78rem;color:var(--muted);font-weight:600}
-.mclose{position:absolute;top:.6rem;right:.6rem;width:2.2rem;height:2.2rem;border-radius:50%;border:1px solid var(--glass-line);background:var(--glass-bg);color:var(--ink);font:400 1.3rem/1 var(--font);cursor:pointer}
-.mclose:hover{border-color:var(--accent-line)}
+.mclose{position:absolute;top:.6rem;right:.6rem;width:2.2rem;height:2.2rem;border-radius:50%;border:2px solid var(--btn-line);background:var(--glass-bg);color:var(--ink);font:400 1.3rem/1 var(--font);cursor:pointer}
+.mclose:hover{background:linear-gradient(var(--btn-hover),var(--btn-hover)),var(--glass-bg)}
 @media (prefers-reduced-motion:reduce){.ltr,.flag,.tphoto img,.mmore,.mcard::before,.ltr::after{transition:none!important}}

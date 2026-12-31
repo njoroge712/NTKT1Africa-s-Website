@@ -33,8 +33,8 @@
 .cdot.on{width:1.6rem;background:var(--accent-line)}
 .cdot:hover{background:color-mix(in srgb,var(--accent-line) 60%,var(--line))}
 .ccount{color:var(--muted);font-size:.9rem;font-weight:600;font-variant-numeric:tabular-nums}
-.cbtn{width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid var(--tile-line);background:var(--tile-bg);color:var(--ink);font:700 1.2rem var(--font);cursor:pointer;transition:background .2s,color .2s,opacity .2s,transform .15s}
-.cbtn:hover:not([aria-disabled="true"]){background:var(--green);color:#fff;border-color:var(--green)}
+.cbtn{width:2.9rem;height:2.9rem;border-radius:50%;border:2px solid var(--btn-line);background:var(--tile-bg);color:var(--ink);font:700 1.2rem var(--font);cursor:pointer;transition:background .2s,color .2s,opacity .2s,transform .15s}
+.cbtn:hover:not([aria-disabled="true"]){background:var(--btn-hover);color:var(--ink);border-color:var(--btn-line)}
 .cbtn:active{transform:scale(.94)}
 .cbtn[aria-disabled="true"]{opacity:.4;cursor:default}
 
