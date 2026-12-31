@@ -3,7 +3,7 @@
 (function(){
   var sec=document.getElementById('team');if(!sec)return;
   var tiles=[].slice.call(sec.querySelectorAll('.ltr'));
-  var people=[].slice.call(sec.querySelectorAll('.tlead,.mcard'));
+  var people=[].slice.call(sec.querySelectorAll('.mcard'));
   var pinned=null;
   function show(c){
     sec.classList.toggle('hl',!!c);

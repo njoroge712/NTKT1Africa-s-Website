@@ -60,8 +60,8 @@
       '<strong>Maquette conceptuelle uniquement.</strong> NTKT n’est ni affilié à OPay, ni soutenu par OPay, ni partenaire d’OPay. Le nom et le logo OPay appartiennent à leur propriétaire et ne servent ici qu’à illustrer l’idée.',
       'Les taux de change se chargent en direct lorsque c’est possible. Sinon, le prototype utilise des taux indicatifs (1 NGN ≈ 0,0945 KES, 0,405 XOF, 1,85 TZS). Les frais affichés correspondent à notre objectif 2030 de 2 % au maximum, à comparer aux 5–10 % actuels. Compte test : 0801 234 5678, mot de passe test1234, n’importe quel code PIN à 4 chiffres.']],
     ['#team-t','Rencontrez l’équipe'],
-    ['#team .lead','Cinq personnes, quatre pays, une même mission. Nos pays d’origine nous donnent notre nom : survolez une lettre pour voir qui vient d’où.'],
-    ['.ltr span',['Nigeria','Togo','Kenya','Tanzanie']],
+    ['#team .lead','Cinq personnes, quatre pays, une même mission. Nos pays d’origine nous donnent notre nom : choisissez une lettre pour voir qui vient d’où.'],
+    ['.ltr-c',['Nigeria','Tanzanie','Kenya','Togo']],
     ['.t-role',['Chef d’équipe','Responsable marketing','Partenariats','Responsable communication','Designer']],
     ['.t-ctry',['<b>K</b>Kenya','<b>N</b>Nigeria','<b>N</b>Nigeria','<b>T</b>Togo','<b>T</b>Tanzanie']],
     ['#team .tbio',[
@@ -73,7 +73,7 @@
     ['#team .tfun',[
       '<span>Anecdote</span>Je joue à Call of Duty Mobile, et je suis bien plus drôle que mon air ne le laisse croire.','<span>Anecdote</span>Je parle cinq langues, et je suis plus sympathique que mon air sérieux ne le laisse paraître.','<span>Anecdote</span>J’écoute 6 à 8 heures de musique par jour.','<span>Anecdote</span>J’aime rencontrer de nouvelles personnes et je ne cesse jamais d’apprendre.','<span>Anecdote</span>Je regarde beaucoup d’animés, mais je ne retiens jamais que deux noms de personnages.']],
     ['#team .brings li',['Leadership','Innovation','Coopération','Soutien','Énergie','Positivité','Créativité','Design graphique','Marketing']],
-    ['.more',['À propos d’Olusomo','À propos d’Oluwalonimi','À propos d’Essi Bénédicte','À propos d’Innocent']],
+    ['.more',['À propos de John','À propos d’Olusomo','À propos d’Oluwalonimi','À propos d’Essi Bénédicte','À propos d’Innocent']],
     ['#journey-t','Notre parcours E-Lab'],
     ['#journey .lead','Cinq défis, de notre présentation au lancement de notre mission. Appuyez sur lecture pour regarder chaque vidéo. Faites glisser, balayez ou utilisez les flèches pour passer d’un défi à l’autre.'],
     ['.slide .tag',['Notre premier défi','Notre deuxième défi','Notre troisième défi','Notre quatrième défi','Réflexion','Notre cinquième défi']],
@@ -111,6 +111,7 @@
     ['#team .tphoto img','alt',['Portrait de John M. Njoroge','Portrait d’Olusomo Orebiyii','Portrait d’Oluwalonimi Orebiyii','Portrait d’Essi Bénédicte AHADJI','Portrait d’Innocent J. Chuwa']],
     ['.ig','aria-label',['John sur Instagram','Olusomo sur Instagram','Oluwalonimi sur Instagram','Essi Bénédicte sur Instagram','Innocent sur Instagram']],
     ['.mclose','aria-label','Fermer'],
+    ['.flag','aria-label',['Drapeau du Nigeria','Drapeau de la Tanzanie','Drapeau du Kenya','Drapeau du Togo']],
     ['.brings','aria-label','Apports à l’équipe'],
     ['.ntkt','aria-label','Comment nos pays d’origine forment NTKT'],
     ['.play','aria-label',['Lire la vidéo : Nous présenter','Lire la vidéo : Découvrir l’Afrique','Lire la vidéo : Help Lab','Lire la vidéo : interview Hunt for Treasure','Lire la vidéo : réflexion sur Hunt for Treasure','Lire la vidéo : Lancer notre mission']],

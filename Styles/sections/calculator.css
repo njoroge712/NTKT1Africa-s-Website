@@ -1,5 +1,5 @@
 /* calculator */
-.calc{background:transparent;border:1px solid var(--line);border-radius:1.5rem;padding:clamp(1.25rem,3vw,2rem)}
+.calc{background:var(--glass-bg);-webkit-backdrop-filter:var(--glass-filter);backdrop-filter:var(--glass-filter);border:1px solid var(--glass-line);border-radius:1.5rem;padding:clamp(1.25rem,3vw,2rem)}
 .calc h2{font-size:1.35rem;margin-bottom:.35rem}
 .calc .hint{color:var(--muted);font-size:.95rem}
 .calc label{display:flex;justify-content:space-between;font-weight:600;margin:1.5rem 0 .5rem}

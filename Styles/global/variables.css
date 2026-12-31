@@ -2,6 +2,8 @@
   --paper:#f6f8f5; --surface:#ffffff; --ink:#0f2419; --muted:#4d6357; --line:#d5ded8;
   --green:#008751; --green-ink:#00663c; --loss:#b8400f; --gold:#e9b44c; --accent:#ae5a09; --accent-line:#d9700f;
   --font:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  /* glass: the see-through frosted look shared by the navbar and every card */
+  --glass-bg:color-mix(in srgb,var(--paper) 55%,transparent); --glass-filter:blur(14px) saturate(1.5); --glass-line:color-mix(in srgb,var(--line) 75%,transparent);
   box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){

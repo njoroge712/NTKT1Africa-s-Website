@@ -3,7 +3,7 @@
 .solution-text p+p{margin-top:1rem}
 .split{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;margin-top:2rem}
 @media (max-width:640px){.split{grid-template-columns:1fr}}
-.split>div{background:var(--surface);border:1px solid var(--line);border-radius:1.25rem;padding:1.25rem 1.5rem}
+.split>div{background:var(--glass-bg);-webkit-backdrop-filter:var(--glass-filter);backdrop-filter:var(--glass-filter);border:1px solid var(--glass-line);border-radius:1.25rem;padding:1.25rem 1.5rem}
 .split h3{font-size:1.2rem;margin-bottom:.35rem;color:var(--green-ink)}
 .split p{color:var(--muted)}
 .feats{list-style:none;margin:2rem 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.5rem}
